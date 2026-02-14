@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bata Jingle Presentation</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+  /* Body */
+  body { 
+    font-family: 'Poppins', sans-serif; 
+    background-color: #f7f5f2; 
+    color: #222222; 
+    margin: 0; 
+    padding: 40px 20px; 
+    text-align: center;
+    user-select: none;
+  }
+
+  /* Disable right-click and text selection */
+  body { -webkit-touch-callout: none; -webkit-user-select: none; -khtml-user-select: none;
+         -moz-user-select: none; -ms-user-select: none; user-select: none; }
+  body.oncontextmenu="return false;"
+
+  /* Card style */
+  .card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    padding: 30px 20px;
+    margin: 20px auto;
+    max-width: 600px;
+    text-align: center;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  .card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+  }
+
+  /* Hero / Headline */
+  h1 { 
+    font-family: 'Montserrat', sans-serif; 
+    font-weight: 700; 
+    font-size: 2rem; 
+    line-height: 1.2;
+  }
+
+  /* Subheadline / Paragraphs */
+  p { 
+    font-size: 1rem; 
+    margin: 15px 0; 
+    line-height: 1.5;
+  }
+
+  /* Audio Player */
+  audio { 
+    margin: 20px 0; 
+    width: 90%; 
+    max-width: 400px; 
+  }
+
+  /* Call-to-Action Button */
+  .cta-button { 
+    display: inline-block; 
+    margin: 30px auto; 
+    padding: 15px 35px; 
+    background: #a81c1c; /* Deep Bata Red */ 
+    color: #ffffff; 
+    text-decoration: none; 
+    font-weight: 600; 
+    font-family: 'Montserrat', sans-serif; 
+    border-radius: 8px; 
+    transition: background 0.3s ease;
+  }
+  .cta-button:hover {
+    background: #8f1717;
+  }
+
+  /* Footer / small disclaimer */
+  .footer-note {
+    font-size: 0.85rem;
+    color: #555555;
+    margin-top: 15px;
+  }
+
+  /* Responsive spacing */
+  @media (max-width: 480px) {
+    h1 { font-size: 1.6rem; }
+    .cta-button { padding: 12px 25px; }
+  }
+</style>
+</head>
+
+<body oncontextmenu="return false;" onselectstart="return false;">
+
+<!-- Hero Card -->
+<div class="card">
+  <h1>Custom Jingles & Campaign Songs for Bata – WarStreet Studios</h1>
+  <p>Short, catchy, brand-ready songs designed exclusively for your campaigns.</p>
+</div>
+
+<!-- Audio Card -->
+<div class="card">
+  <p><strong>Bata Jingle MP3</strong></p>
+  <audio controls controlsList="nodownload">
+    <source src="bata.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+  <p class="footer-note">
+  ⚠️ This demo is for review purposes only. Full jingle will be delivered upon approval and payment. Not for commercial use.
+  </p>
+</div>
+
+<!-- Call-to-Action Card -->
+<div class="card">
+  <a href="https://wa.me/263779388560" class="cta-button">Contact via WhatsApp</a>
+</div>
+
+<!-- Footer / Exclusive Note Card -->
+<div class="card">
+  <p class="footer-note">
+  This presentation and demo were prepared exclusively for Bata. Unauthorized use or distribution is prohibited.
+  </p>
+</div>
+
+</body>
+</html>
